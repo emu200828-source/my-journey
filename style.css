@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: black;
+}
+
+/* tombol hamburger */
+
+.menu-btn {
+    font-size: 25px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* sidebar */
+
+#sidebar {
+    position: fixed;
+    left: -260px;
+    top: 0;
+    width: 260px;
+    height: 100%;
+    background: #111;
+    color: white;
+    transition: 0.3s;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+
+/* header sidebar */
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-bottom: 1px solid #333;
+}
+
+
+/* menu sidebar */
+
+#sidebar a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+}
+
+#sidebar a:hover {
+    background: #222;
+}
+
+
+/* close button */
+
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* overlay */
+
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.music-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: black;
+    color: #283845;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+    /* box-shadow: 0 0 15px #f2d59380; */
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #f2d59380;
+}
+
+.music-btn.active {
+    background: #283845;
+    color: #f2d593;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.book-btn {
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.book-btn:hover {
+    border: 1px solid #eac23f;
+    color: #eac23f;
+}
+
+
+/* HERO */
+
+.hero {
+    height: 80vh;
+    background: url("img/japan.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 80px;
+    letter-spacing: 10px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 10px;
+    width: 120px;
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 1px 3px 8px #eac23f;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+/* ABOUT */
+
+.about {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.timeline {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.day {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* INCLUDED */
+
+.included {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.box-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.box {
+    border: 1px solid white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 300px;
+    padding: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px 30px;
+    border: none;
+    background: white;
+    cursor: pointer;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
